@@ -1,13 +1,5 @@
 Offline Progress - what happens while offline (stamina, pet adventures, pet item find)
 
-Classes - what does each class prefer, stat-wise
-
-Premium Upgrades - what are all of them, and what do they do?
-
-Pet Adventures - your pet can still join in combat, you can send up to 3, they can't go on multiple adventures at once
-
-Pet Ascending - how it works
-
 Providences - fate lake & how providences work
 
 Pet souls - how they work
